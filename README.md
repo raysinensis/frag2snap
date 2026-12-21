@@ -6,6 +6,9 @@ groups, attributes, dtypes and values (`obs` QC columns,
 `obsm['fragment_paired']`, `uns['reference_sequences']`). The barcode order of
 the input doesn't matter.
 
+## Benchmarking
+![Runtime and scratch disk usage benchmarking](https://github.com/raysinensis/frag2snap/blob/main/docs/frag_bench.png)
+
 ## Usage
 
 ```bash
